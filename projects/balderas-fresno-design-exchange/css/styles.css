@@ -1,0 +1,187 @@
+
+/* ========================================
+   SHARED NAVIGATION
+   ======================================== */
+
+.conference-navbar {
+    background-color: #fffdf8;
+    border-bottom: 0.2rem solid #f6c453;
+}
+
+.conference-navbar .navbar-brand {
+    color: #24344d;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+    white-space: normal;
+}
+
+.conference-navbar .nav-link {
+    color: #24344d;
+    font-weight: bold;
+}
+
+.conference-navbar .nav-link:hover,
+.conference-navbar .nav-link:focus,
+.conference-navbar .nav-link.active {
+    color: #a63d40;
+}
+
+.conference-navbar ul {
+    margin-bottom: 0;
+    padding-left: 0;
+    list-style: none;
+}
+/* ========================================
+   WORKSHOPS PAGE HEADER
+   ======================================== */
+
+   .workshops-header {
+    padding: 5rem 0;
+    background-color: #24344d;
+    color: #ffffff;
+}
+
+.workshops-header h1 {
+    max-width: 10ch;
+    margin: 0 0 1rem;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.75rem, 8vw, 5rem);
+    line-height: 1;
+}
+
+.workshops-introduction {
+    max-width: 42rem;
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.workshops-eyebrow,
+.section-label {
+    color: #f6c453;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-label {
+    color: #a63d40;
+}
+
+
+/* ========================================
+   WORKSHOP CARDS
+   ======================================== */
+
+.workshops-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.workshops-heading {
+    max-width: 44rem;
+    margin-bottom: 2rem;
+}
+
+.workshops-heading h2 {
+    margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.workshop-card {
+    overflow: hidden;
+    background-color: #fffdf8;
+    border: 0.15rem solid #24344d;
+    border-radius: 0.75rem;
+    box-shadow: 0.4rem 0.4rem 0 #f6c453;
+}
+
+.workshop-card .card-body {
+    padding: 1.5rem;
+}
+
+.workshop-card .card-title {
+    color: #a63d40;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+}
+
+.workshop-card .card-text {
+    margin-bottom: 1.5rem;
+}
+
+.workshop-meta {
+    margin-bottom: 0.5rem;
+    color: #24344d;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.workshop-button {
+    background-color: #a63d40;
+    border-color: #a63d40;
+    font-weight: bold;
+}
+
+.workshop-button:hover,
+.workshop-button:focus {
+    background-color: #7f2e31;
+    border-color: #7f2e31;
+}
+
+
+/* ========================================
+   REGISTRATION SECTION
+   ======================================== */
+
+.registration-section {
+    padding: 4.5rem 0;
+    margin-bottom: -3rem;
+    background-color: #3f715f;
+    color: #ffffff;
+}
+
+.registration-section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.registration-text {
+    max-width: 42rem;
+    margin: 0 auto 1.5rem;
+}
+
+.registration-button {
+    color: #24344d;
+    font-weight: bold;
+}
+
+/* Schedule Cards */
+.card {
+    border: 1px solid #C99A50;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* Schedule Headings */
+main h1,
+main h2 {
+    color: #25334B;
+}
+
+/* Schedule Sections */
+main section {
+    line-height: 1.7;
+}

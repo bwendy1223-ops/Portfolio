@@ -1,0 +1,50 @@
+=============================================================================
+PROJECT IMAGE CREDITS
+Last Updated: August 31 2026
+=============================================================================
+[Luna & Leaf Section]
+    - File: books.tea.jpg
+    - Description: A room having tea and booksin the background
+    - Creater: X; Someone17
+    - Source: Unsplash (http://unsplash.com)
+    - License: Unsplash License (Free to use, attribution appreciated)
+
+
+
+
+[Offerings & Events Section]
+    - File: book.jpg
+    - Description: line of books
+    - Creater: Tom Hermans
+    - Source: Unsplash (http://unsplash.com)
+    - License: Unsplash License (Free to use, attribution appreciated)
+
+
+
+
+
+
+
+[Featured Teas]
+    - File: teas-more.jpg
+    - Description: A tea pot with a mug next to a sandwhich. 
+    - Creater:  Mayur Roxan
+    - Source: Unsplash (http://unsplash.com)
+    - Liscense: Unsplash License (Free to use, attribution appreciated)
+
+
+
+
+[Community Activits]
+    - File: quiet-reading.jpg
+    - Description: Someone in a shop looking around for a book.
+    - Creater: Takahiro Taguchi
+    - Source: Unsplash (http://unsplash.com)
+    - License: Unsplash License (Free to use, attribution appreciated)
+
+
+
+
+
+
+[Footer]
